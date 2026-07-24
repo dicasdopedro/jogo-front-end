@@ -1,0 +1,18 @@
+{
+  "name": "jogo-front-end",
+  "version": "1.0.0",
+  "description": "Jornada Front-End - Jogo de Aprendizagem com banco de dados",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["jogo", "aprendizagem", "front-end", "html", "css", "javascript", "react"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.2",
+    "sql.js": "^1.14.1"
+  }
+}
